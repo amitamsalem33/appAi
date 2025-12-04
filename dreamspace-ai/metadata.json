@@ -1,0 +1,7 @@
+{
+  "name": "DreamSpace AI",
+  "description": "A flagship interior design generative AI platform. Transform your space with professional style DNA extraction and shoppable designs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
